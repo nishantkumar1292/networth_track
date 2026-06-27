@@ -2,7 +2,7 @@ import { SubmissionInputSchema } from "@/data/schema";
 import { pricing } from "@/lib/pricing";
 import { flags } from "@/lib/env";
 import { getStripe } from "@/lib/stripe";
-import { createDraft, attachStripeSession } from "@/lib/submissions";
+import { createDraft, createResearchDraft, attachStripeSession } from "@/lib/submissions";
 import { site } from "@/config/site";
 
 export const runtime = "nodejs";
@@ -31,6 +31,47 @@ export async function POST(req: Request) {
   }
 
   const raw = (body ?? {}) as Record<string, unknown>;
+
+  // --- AI research mode: the visitor picked a candidate; the agent does the work after payment ---
+  if (raw.mode === "research") {
+    const cand = (raw.candidate ?? {}) as Record<string, unknown>;
+    const name = typeof cand.name === "string" ? cand.name.trim() : "";
+    if (name.length < 2) {
+      return Response.json({ error: "invalid", message: "Pick a person to add first." }, { status: 422 });
+    }
+    const email = typeof raw.email === "string" ? raw.email : undefined;
+    const amountCents = pricing.addCents;
+    try {
+      const draft = await createResearchDraft({ name, candidate: cand, amountCents, currency: pricing.currency, submitterEmail: email });
+      const stripe = getStripe();
+      const origin = new URL(req.url).origin;
+      const session = await stripe.checkout.sessions.create({
+        mode: "payment",
+        line_items: [
+          {
+            quantity: 1,
+            price_data: {
+              currency: pricing.currency,
+              unit_amount: amountCents,
+              product_data: {
+                name: `${site.name} ${name} · AI-researched profile`,
+                description: "Our research agent reads the web and builds the dashboard after payment.",
+              },
+            },
+          },
+        ],
+        metadata: { submissionId: draft.id, type: "research" },
+        success_url: `${origin}/add?status=success&id=${draft.id}`,
+        cancel_url: `${origin}/add?status=cancelled`,
+      });
+      await attachStripeSession(draft.id, session.id);
+      return Response.json({ url: session.url });
+    } catch (err) {
+      const message = err instanceof Error ? err.message : "checkout_failed";
+      return Response.json({ error: "checkout_failed", message }, { status: 500 });
+    }
+  }
+
   const inputCandidate = "input" in raw ? raw.input : raw;
   const parsed = SubmissionInputSchema.safeParse(inputCandidate);
   if (!parsed.success) {

@@ -1,7 +1,9 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import type { Person } from "@/data/schema";
 import { PersonSwitcher } from "./PersonSwitcher";
 import { StatBlock } from "./StatBlock";
@@ -36,6 +38,13 @@ export function Experience({ people }: { people: Person[] }) {
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
           >
             <StatBlock person={person} rank={rank} />
+            <Link
+              href={`/p/${person.slug}`}
+              className="mt-7 inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-sm font-medium text-gold transition-all hover:bg-gold/20 hover:shadow-[0_0_24px_-6px_rgba(212,175,55,0.6)]"
+            >
+              Open the book of {person.name.split(" ")[0]}
+              <ArrowRight size={15} />
+            </Link>
           </motion.div>
         </AnimatePresence>
 

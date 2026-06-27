@@ -1,0 +1,33 @@
+{
+  "bio": "Elon Musk is a technology entrepreneur and investor who runs both the electric-car maker Tesla and the rocket company SpaceX, while also controlling the social platform X and the artificial-intelligence venture xAI. After building and selling early internet companies, he staked his fortune on electric vehicles and private spaceflight, eventually becoming the world's richest person and, in 2026, the first individual ever valued at more than a trillion dollars. His influence now reaches far beyond business into American politics and the global debate over the future of technology.",
+  "facts": [
+    { "label": "Born", "value": "June 28, 1971 (Pretoria, South Africa)" },
+    { "label": "Education", "value": "University of Pennsylvania (B.A. Physics, B.S. Economics, Wharton); briefly enrolled at Stanford" },
+    { "label": "Citizenship", "value": "South Africa, Canada, and the United States" },
+    { "label": "Known for", "value": "Co-founder and CEO of Tesla and SpaceX; owner of X and xAI" },
+    { "label": "Family", "value": "Son of Maye and Errol Musk; father of at least 14 children by several partners" }
+  ],
+  "sections": [
+    { "heading": "Early life", "body": "Musk grew up in Pretoria as the eldest child of Maye, a Canadian-born model, and Errol, a South African engineer. A bookish and largely self-taught boy, he learned to code at an early age and sold a simple video game when he was about twelve. Determined to reach the heart of the tech world, he left South Africa as a teenager, claimed Canadian citizenship through his mother, and ultimately moved to the United States to study physics and economics at the University of Pennsylvania." },
+    { "heading": "From PayPal to Mars", "body": "After walking away from a Stanford graduate program almost immediately, Musk launched the web-software firm Zip2 in the mid-1990s and sold it for a sizable profit. He funneled those proceeds into an online bank that merged into what became PayPal, cashing out again when eBay acquired it in 2002. With that money he founded SpaceX the same year, wagering that privately built, reusable rockets could dramatically lower the cost of reaching orbit and one day ferry humans to Mars, a gamble that grew the company into NASA's leading launch partner." },
+    { "heading": "The Tesla fortune", "body": "Musk came aboard the young carmaker Tesla as an early investor and chairman in 2004, stepped in as chief executive during the 2008 financial crisis, and dragged the company from the brink of collapse to mass production of electric cars. As Tesla's share price surged through the early 2020s, his roughly one-quarter stake made him the wealthiest person alive. In late 2025, Tesla shareholders approved a record compensation plan potentially worth a trillion dollars, tied to steep targets for the company's market value, robotics, and self-driving software." },
+    { "heading": "X, xAI and politics", "body": "In 2022 Musk bought Twitter for forty-four billion dollars, rebranded it as X, and remade it into a megaphone for his own commentary before folding it into his AI startup xAI. He plunged into politics in 2024, bankrolling Donald Trump's return to power and then briefly heading a cost-cutting effort dubbed the Department of Government Efficiency. He exited that role in May 2025, after which a bitter and very public rupture with Trump unfolded across social media for the rest of the year." },
+    { "heading": "Today", "body": "As of mid-2026, Musk simultaneously leads Tesla, SpaceX, xAI, and several smaller ventures while remaining the most closely watched figure in technology. After briefly crossing the trillion-dollar mark, swinging share prices left his fortune valued in the hundreds of billions. He continues to divide his time between scaling electric cars and humanoid robots, expanding satellite internet, and pursuing his long-declared ambition of settling people on Mars." }
+  ],
+  "image": { "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Elon_Musk_-_54820081119_%28cropped%29.jpg", "alt": "Elon Musk", "credit": "Wikimedia Commons", "source": "https://en.wikipedia.org/wiki/Elon_Musk" },
+  "gallery": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Elon_Musk%2C_Tesla_Factory%2C_Fremont_%28CA%2C_USA%29_%288765031426%29.jpg/500px-Elon_Musk%2C_Tesla_Factory%2C_Fremont_%28CA%2C_USA%29_%288765031426%29.jpg", "caption": "Musk beside a Tesla Model S at the company's Fremont factory in 2011", "credit": "Wikimedia Commons" },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/SpaceX_CEO_Elon_Musk_visits_N%26NC_and_AFSPC_%28190416-F-ZZ999-006%29_%28cropped%29.jpg/500px-SpaceX_CEO_Elon_Musk_visits_N%26NC_and_AFSPC_%28190416-F-ZZ999-006%29_%28cropped%29.jpg", "caption": "Musk outlining SpaceX's plans to U.S. aerospace and defense commanders in 2019", "credit": "Wikimedia Commons" },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/P20250530DT-0013_President_Donald_Trump_participates_in_a_press_conference_with_departing_DOGE_adviser_Elon_Musk_%28cropped%29.jpg/500px-P20250530DT-0013_President_Donald_Trump_participates_in_a_press_conference_with_departing_DOGE_adviser_Elon_Musk_%28cropped%29.jpg", "caption": "Musk alongside President Donald Trump at a May 2025 press conference", "credit": "Wikimedia Commons" }
+  ],
+  "videos": [
+    { "youtubeId": "cdZZpaB2kDM", "title": "Elon Musk talks Twitter, Tesla and how his brain works — live at TED2022" },
+    { "youtubeId": "YRvf00NooN8", "title": "Elon Musk: A future worth getting excited about | TED" },
+    { "youtubeId": "mh45igK4Esw", "title": "Elon Musk: How I Became The Real 'Iron Man' (2014 Documentary)" }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Elon_Musk",
+    "https://en.wikipedia.org/wiki/Department_of_Government_Efficiency",
+    "https://www.cnbc.com/2025/11/06/tesla-shareholders-musk-pay.html"
+  ]
+}

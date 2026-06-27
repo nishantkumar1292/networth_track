@@ -1,0 +1,30 @@
+{
+  "bio": "Larry Page is an American computer scientist and entrepreneur who, together with Sergey Brin, transformed a Stanford graduate research project into Google, the company that reshaped how the world finds information online. He was Google's founding chief executive and later led Alphabet, the holding company he helped create in 2015 to sit above Google and a portfolio of ambitious long-term ventures. Now stepped back from daily management, he remains a controlling shareholder and one of the wealthiest people alive.",
+  "facts": [
+    { "label": "Born", "value": "March 26, 1973 (Lansing, Michigan)" },
+    { "label": "Education", "value": "University of Michigan (B.S. computer engineering, 1995); Stanford University (M.S. computer science)" },
+    { "label": "Citizenship", "value": "United States" },
+    { "label": "Known for", "value": "Co-founding Google; co-creating the PageRank algorithm; co-founding and leading Alphabet" },
+    { "label": "Family", "value": "Married to Lucinda Southworth since 2007; two children" }
+  ],
+  "sections": [
+    { "heading": "Early life", "body": "Lawrence Edward Page was born in 1973 and grew up near Lansing, Michigan, in a home saturated with computing. His father was a computer science professor and his mother taught programming, so machines, gadgets, and stacks of science and technology magazines were a normal part of his childhood. He attended a Montessori school as a young child, an experience he later credited with encouraging independent, hands-on curiosity, and he developed an early habit of taking things apart to understand how they worked. By his early teens he had already set his sights on someday starting a company of his own." },
+    { "heading": "Inventing search at Stanford", "body": "After completing an engineering degree at the University of Michigan, Page entered the computer science doctoral program at Stanford, where he crossed paths with fellow student Sergey Brin. Hunting for a dissertation topic, he grew fascinated by the link structure of the World Wide Web and the idea that a page's importance could be judged by which other pages pointed to it. That insight became a project nicknamed BackRub and, with Brin, the PageRank algorithm, a method of ranking pages by the number and quality of their inbound links. Their academic paper describing the approach laid the foundation for a search engine far more useful than anything then available." },
+    { "heading": "Building Google", "body": "In 1998 Page and Brin incorporated Google, a play on googol, the figure one followed by a hundred zeros, signaling their aim to organize an immense web of information. Operating at first from a rented suburban garage, they scaled the search engine quickly as its results proved dramatically sharper than those of competitors. Page was the company's first chief executive, handed the role to Eric Schmidt in 2001 as the business grew, and then returned as CEO in 2011. During his leadership Google made transformative bets, including acquiring Android and pushing aggressively into mobile, video, advertising, and cloud computing." },
+    { "heading": "Alphabet and moonshots", "body": "In 2015 Page orchestrated an unusual corporate overhaul, tucking Google inside a newly formed parent named Alphabet and taking the helm as its chief executive. The structure was meant to give Google's profitable core room to run while allowing far longer-horizon experiments to operate as separate companies. Under this umbrella he backed so-called moonshots such as self-driving cars, which grew into Waymo, the longevity venture Calico, internet-delivery balloons, and connected-home efforts. He also personally invested in futuristic transportation, funding startups working on electric flying vehicles." },
+    { "heading": "Today", "body": "Page stepped down as Alphabet's chief executive at the close of 2019, passing leadership to Sundar Pichai while retaining a board seat and, alongside Brin, voting control through special shares. Keeping a notably low public profile, he has continued investing in frontier technology and is reported to have backed new artificial-intelligence ventures in recent years. As of 2026 his fortune, anchored by his Alphabet holdings, ranks him among the two or three wealthiest individuals on Earth." }
+  ],
+  "image": { "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Larry_Page_in_the_European_Parliament%2C_17.06.2009_%28cropped_2%29.jpg", "alt": "Larry Page", "credit": "Wikimedia Commons", "source": "https://en.wikipedia.org/wiki/Larry_Page" },
+  "gallery": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Larry_Page.jpg", "caption": "Larry Page in 2003", "credit": "Wikimedia Commons" },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Schmidt-Brin-Page-20080520.jpg", "caption": "Eric Schmidt, Sergey Brin, and Larry Page in 2008", "credit": "Wikimedia Commons" }
+  ],
+  "videos": [
+    { "youtubeId": "mArrNRWQEso", "title": "Where's Google going next? | Larry Page (TED)" },
+    { "youtubeId": "3_QFuus-P98", "title": "Larry Page Commencement Address — University of Michigan" }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Larry_Page",
+    "https://www.bloomberg.com/billionaires/profiles/lawrence-e-page/"
+  ]
+}

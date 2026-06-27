@@ -1,0 +1,30 @@
+{
+  "bio": "Michael Dell is an American entrepreneur and investor who turned a computer business he ran from his college dorm into one of the world's largest technology companies. As founder, chairman, and chief executive of Dell Technologies, he popularized a build-to-order, sell-direct model that reshaped the personal-computer industry and later positioned his company at the heart of the artificial-intelligence infrastructure boom. He consistently ranks among the wealthiest people in the world and oversees both a large family investment office and a major philanthropic foundation.",
+  "facts": [
+    { "label": "Born", "value": "February 23, 1965 (Houston, Texas)" },
+    { "label": "Education", "value": "University of Texas at Austin (left as a freshman to run his computer business)" },
+    { "label": "Citizenship", "value": "United States" },
+    { "label": "Known for", "value": "Founder, chairman & CEO of Dell Technologies; pioneer of direct-to-customer PC sales" },
+    { "label": "Family", "value": "Wife Susan Dell; four children; based in Austin, Texas" }
+  ],
+  "sections": [
+    { "heading": "Early life", "body": "Dell was born in Houston in 1965 to a father who worked as an orthodontist and a mother who was a stockbroker. As a teenager he was fascinated by early personal computers and by business, taking machines apart to upgrade them and earning money through ventures like selling newspaper subscriptions. In 1983 he enrolled at the University of Texas at Austin intending to study medicine, but he soon spent far more time buying components and assembling improved computers to sell than he did on coursework." },
+    { "heading": "A company from a dorm room", "body": "In 1984, with about a thousand dollars in starting capital, Dell launched a business selling custom-built computers directly to buyers, cutting out retail middlemen to lower prices. He left university at age nineteen to run the firm full time, incorporating it as Dell Computer Corporation. The company went public in 1988, and by 1992 Dell had become the youngest chief executive ever to lead a Fortune 500 company. Its direct-sales approach, later amplified by online ordering, helped Dell grow into the world's top-selling PC maker in the early 2000s." },
+    { "heading": "Going private, then public again", "body": "After years of slowing growth and intense competition, Dell joined with the investment firm Silver Lake in 2013 to buy the company back from public shareholders in a deal worth roughly twenty-five billion dollars, freeing it from short-term market pressure. The following years brought a transformational move: the acquisition of data-storage giant EMC, including its controlling stake in VMware, for about sixty-seven billion dollars, one of the largest technology takeovers in history. In 2018 the reorganized business, renamed Dell Technologies, returned to public stock markets." },
+    { "heading": "The AI-server era", "body": "As companies raced to build artificial-intelligence systems, Dell Technologies became a leading supplier of the high-powered servers and infrastructure that run AI data centers, working closely with chipmaker Nvidia. Surging demand for these AI-optimized machines swelled the company's order backlog and lifted its share price. The rally pushed Michael Dell's personal fortune sharply higher, returning him to the upper ranks of the world's billionaires across 2025 and 2026." },
+    { "heading": "Today", "body": "Dell continues to serve as founder, chairman, and chief executive of Dell Technologies. Beyond the company, he directs his family's investment firm, operating as DFO Management, and together with his wife Susan he leads the Michael & Susan Dell Foundation, which has committed billions of dollars toward children's health and education. The couple have four children and remain based in Austin, Texas." }
+  ],
+  "image": { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Michael_Dell_%2852548152888%29_%28cropped%29.jpg", "alt": "Michael Dell", "credit": "Wikimedia Commons", "source": "https://en.wikipedia.org/wiki/Michael_Dell" },
+  "gallery": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Michael_Dell_at_Oracle_OpenWorld.JPG", "caption": "Michael Dell addressing the Oracle OpenWorld conference in San Francisco (2010)", "credit": "Wikimedia Commons" }
+  ],
+  "videos": [
+    { "youtubeId": "gOr9ksIrpPQ", "title": "Michael Dell, Dell Technologies | Dell Technologies World 2026" },
+    { "youtubeId": "Nk7WW2GVagY", "title": "Dell CEO Michael Dell: AI demand is very solid" },
+    { "youtubeId": "srijRBNL1uo", "title": "Dell CEO Michael Dell sits down with Jim Cramer at Nvidia GTC" }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Michael_Dell",
+    "https://commons.wikimedia.org/wiki/File:Michael_Dell_at_Oracle_OpenWorld.JPG"
+  ]
+}

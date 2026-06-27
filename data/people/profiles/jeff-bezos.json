@@ -1,0 +1,32 @@
+{
+  "bio": "Jeff Bezos is the American entrepreneur who launched Amazon in 1994 and grew it from a garage-run online bookshop into one of the world's most valuable companies, spanning retail, cloud computing, streaming, and consumer devices. He went on to found the rocket venture Blue Origin, bought The Washington Post, and held the title of world's richest person for much of the late 2010s. As of 2026 he chairs Amazon's board and remains among the very wealthiest people alive.",
+  "facts": [
+    { "label": "Born", "value": "January 12, 1964 (Albuquerque, New Mexico)" },
+    { "label": "Education", "value": "Princeton University, B.S.E. in electrical engineering and computer science (1986)" },
+    { "label": "Citizenship", "value": "United States" },
+    { "label": "Known for", "value": "Founding Amazon and Blue Origin; owner of The Washington Post" },
+    { "label": "Family", "value": "Wife Lauren Sánchez (married 2025); four children with ex-wife MacKenzie Scott" }
+  ],
+  "sections": [
+    { "heading": "Early life", "body": "Born in Albuquerque, New Mexico, he was raised by his teenage mother Jacklyn and his adoptive father Mike Bezos, a Cuban immigrant who gave him his surname. The family settled first in Houston and later Miami, and the young Jeff showed an early gift for tinkering, spending boyhood summers working on his grandfather's sprawling Texas ranch. A top student, he finished high school as valedictorian and then studied electrical engineering and computer science at Princeton, graduating in 1986." },
+    { "heading": "Building Amazon", "body": "After Princeton, Bezos worked in finance and rose quickly at the New York hedge fund D. E. Shaw before leaving to pursue the fast-growing commercial internet. In 1994 he and his then-wife MacKenzie drove across the country and started an online bookstore out of a rented home near Seattle, sketching the business plan along the way. He picked the name Amazon to evoke the planet's largest river and to sit near the front of alphabetical listings, all while cautioning early backers that the company stood a real chance of going under." },
+    { "heading": "From bookstore to everything store", "body": "Amazon went public in 1997 and quickly stretched beyond books into music, electronics, and nearly every other type of merchandise. Rather than chase short-term profit, Bezos reinvested relentlessly, survived the dot-com bust, and bet on entirely new businesses such as Amazon Web Services, the Kindle e-reader, and the Alexa voice assistant. Those wagers turned the firm into a retail, logistics, and cloud-computing powerhouse and, by 2018, made Bezos the richest individual on the planet." },
+    { "heading": "Blue Origin and beyond", "body": "A lifelong space enthusiast, Bezos founded the aerospace company Blue Origin in 2000 with the distant goal of moving heavy industry off the Earth. He bought The Washington Post in 2013 and pursues other investments through his personal firm, Bezos Expeditions. On July 20, 2021, he flew aboard Blue Origin's New Shepard rocket on its first crewed mission, briefly reaching space alongside his brother and two fellow passengers." },
+    { "heading": "Today", "body": "Bezos handed the Amazon chief executive role to Andy Jassy in mid-2021 and now serves as executive chairman, spending more of his time on Blue Origin, philanthropy, and investing. In June 2025 he married media personality Lauren Sánchez in a widely covered ceremony in Venice. As of 2026 he remains among the wealthiest people alive, his fortune anchored by his Amazon stake." }
+  ],
+  "image": { "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg", "alt": "Jeff Bezos", "credit": "Wikimedia Commons", "source": "https://en.wikipedia.org/wiki/Jeff_Bezos" },
+  "gallery": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jeffrey_P._Bezos_1986.jpg", "caption": "Bezos pictured in his 1986 Princeton University yearbook", "credit": "Wikimedia Commons" },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Jeff_Bezos_visits_the_Robot_Co-op_in_2005.jpg", "caption": "Bezos visiting the Seattle startup Robot Co-op in 2005", "credit": "Wikimedia Commons" },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Lauren_S%C3%A1nchez_and_Jeff_Bezos.jpg", "caption": "Bezos with Lauren Sánchez in 2021", "credit": "Wikimedia Commons" }
+  ],
+  "videos": [
+    { "youtubeId": "HX9l6J0AcAA", "title": "Jeff Bezos and Blue Origin crew launch into space on New Shepard" },
+    { "youtubeId": "zN1PyNwjHpc", "title": "Jeff Bezos, CEO and Founder, Amazon" }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jeff_Bezos",
+    "https://en.wikipedia.org/wiki/Blue_Origin_NS-16",
+    "https://en.wikipedia.org/wiki/Wedding_of_Jeff_Bezos_and_Lauren_S%C3%A1nchez"
+  ]
+}

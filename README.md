@@ -96,3 +96,10 @@ fixing a data point (with a source), adding a person dataset, accessibility, or 
 ## License
 
 [GNU AGPL-3.0](LICENSE) © the AUREUM maintainers.
+
+## TODOs
+
+- [ ] I am deeply fascinated by the book of Leon. I wanted that book to exist for all great people, and this is my effort to build that book. call the website, thebookof.com (.com Is not available, so I think some of the other domains that I'm thinking of are:
+- thebookof.agency
+- thebookof.builders
+- thebookof.best)

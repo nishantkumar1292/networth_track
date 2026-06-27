@@ -43,6 +43,31 @@ export const PersonMetaSchema = z.object({
   createdAt: z.string(),
 });
 
+/** A media item (image) with attribution. */
+export const ProfileImageSchema = z.object({
+  url: z.string(),
+  alt: z.string().optional(),
+  caption: z.string().optional(),
+  credit: z.string().optional(),
+  source: z.string().optional(),
+});
+
+export const ProfileVideoSchema = z.object({
+  youtubeId: z.string(),
+  title: z.string().optional(),
+});
+
+/** Rich, optional editorial layer rendered on a person's dedicated page. */
+export const ProfileSchema = z.object({
+  bio: z.string().optional(),
+  facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+  sections: z.array(z.object({ heading: z.string(), body: z.string() })).default([]),
+  image: ProfileImageSchema.optional(),
+  gallery: z.array(ProfileImageSchema).default([]),
+  videos: z.array(ProfileVideoSchema).default([]),
+  sources: z.array(z.string()).default([]),
+});
+
 export const PersonSchema = z.object({
   id: z.string(),
   slug: z.string(),
@@ -56,6 +81,7 @@ export const PersonSchema = z.object({
   sources: z.array(z.string()).default([]),
   series: z.array(SeriesPointSchema).min(2),
   events: z.array(EventSchema).default([]),
+  profile: ProfileSchema.optional(),
   meta: PersonMetaSchema,
 });
 
@@ -64,6 +90,8 @@ export type Category = z.infer<typeof CategorySchema>;
 export type SeriesPoint = z.infer<typeof SeriesPointSchema>;
 export type NetWorthEvent = z.infer<typeof EventSchema>;
 export type PersonStatus = z.infer<typeof PersonStatusSchema>;
+export type Profile = z.infer<typeof ProfileSchema>;
+export type ProfileImage = z.infer<typeof ProfileImageSchema>;
 export type Person = z.infer<typeof PersonSchema>;
 
 /** What a visitor submits when paying to add (or edit) a person. */

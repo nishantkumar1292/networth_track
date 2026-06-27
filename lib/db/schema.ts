@@ -9,6 +9,7 @@ export const submissions = pgTable("submissions", {
   id: uuid("id").defaultRandom().primaryKey(),
   type: text("type").notNull().default("add"), // "add" | "edit"
   targetSlug: text("target_slug"), // set when editing an existing person
+  slug: text("slug"), // canonical slug once an agent-researched person is published
   status: text("status").notNull().default("awaiting_payment"),
   name: text("name").notNull(),
   data: jsonb("data").notNull(), // the validated SubmissionInput payload

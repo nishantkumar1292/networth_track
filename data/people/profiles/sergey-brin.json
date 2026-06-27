@@ -1,0 +1,30 @@
+{
+  "bio": "Sergey Brin is an American computer scientist and entrepreneur who, together with Larry Page, founded Google in 1998 and turned a Stanford graduate-school project into one of the most influential technology companies ever built. He later served as president of Alphabet, Google's holding company, before stepping back from daily management in 2019. In 2023 he returned to hands-on engineering work, throwing himself into the development of Google's Gemini artificial intelligence models.",
+  "facts": [
+    { "label": "Born", "value": "August 21, 1973 (Moscow, Soviet Union)" },
+    { "label": "Education", "value": "B.S. computer science & mathematics, University of Maryland (1993); M.S., Stanford University" },
+    { "label": "Citizenship", "value": "American (emigrated from the Soviet Union as a child in 1979)" },
+    { "label": "Known for", "value": "Co-founding Google and Alphabet; co-inventing the PageRank search algorithm" },
+    { "label": "Family", "value": "Son of mathematician Mikhail Brin; formerly married to Anne Wojcicki and later Nicole Shanahan; father of three" }
+  ],
+  "sections": [
+    { "heading": "From Moscow to Maryland", "body": "Brin was born in Moscow in 1973 into a Jewish family that faced discrimination in the Soviet Union. His father, a mathematician, and his mother, a scientist, brought the family to the United States in 1979 in search of greater freedom and opportunity, settling in the Maryland suburbs. Raised around mathematics, Brin enrolled at the University of Maryland and completed his undergraduate degree in computer science and mathematics by the age of nineteen." },
+    { "heading": "Meeting Larry at Stanford", "body": "Brin moved on to Stanford University for graduate study in computer science, where he crossed paths with Larry Page. The two began investigating how the link structure of the World Wide Web could be used to measure the importance of pages. That research, first nicknamed BackRub, produced the PageRank algorithm, which judged a page's relevance by the number and quality of other pages pointing to it." },
+    { "heading": "Building Google", "body": "The search engine the pair built proved far sharper than the alternatives of the day, and in 1998 they incorporated Google, working at first out of a rented garage in the San Francisco Bay Area. The company grew explosively, went public in 2004, and pushed well beyond search into advertising, mobile software, online video, and cloud computing. When the business reorganized itself under a new parent company called Alphabet in 2015, Brin took on the title of president." },
+    { "heading": "Moonshots and AI", "body": "Brin was long drawn to ambitious moonshot bets, championing projects such as the Google Glass headset, which he memorably demonstrated on the TED stage in 2013, along with self-driving cars and other experiments inside the company's research lab. He has also directed substantial funding toward Parkinson's disease research, a cause tied to his family history, and has backed ventures ranging from lighter-than-air airships to longevity science. After stepping down as Alphabet's president in 2019, he was pulled back to the company in 2023 by the rapid acceleration of modern artificial intelligence." },
+    { "heading": "Today", "body": "As of 2026, Brin is once again a hands-on contributor at Google, devoting much of his time to the Gemini family of AI models and arguing publicly that no computer scientist should be sitting out such a pivotal moment in the field. He remains a board member and controlling shareholder of Alphabet, whose surging valuation has kept his fortune among the ten largest in the world. He has called his return from retirement the right decision and stayed closely involved in steering the company toward artificial general intelligence." }
+  ],
+  "image": { "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sergey_Brin_Ted_2010_%28cropped%29.jpg", "alt": "Sergey Brin speaking at TED in 2010", "credit": "Wikimedia Commons", "source": "https://en.wikipedia.org/wiki/Sergey_Brin" },
+  "gallery": [
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Schmidt-Brin-Page-20080520.jpg", "caption": "Eric Schmidt, Sergey Brin, and Larry Page together in 2008", "credit": "Wikimedia Commons" },
+    { "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Sergey_Brin%2C_Web_2.0_Conference.jpg", "caption": "Brin at the Web 2.0 Conference in 2005", "credit": "Wikimedia Commons" }
+  ],
+  "videos": [
+    { "youtubeId": "IessjPY9gwI", "title": "Sergey Brin: Why Google Glass? (TED)" },
+    { "youtubeId": "M2ZtBQI2-GY", "title": "Demis Hassabis + Sergey Brin: AGI by 2030?" }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sergey_Brin",
+    "https://www.ted.com/talks/sergey_brin_why_google_glass"
+  ]
+}

@@ -4,16 +4,15 @@
  * placeholders with your own before deploying.
  */
 export const site = {
-  name: "AUREUM",
-  eyebrow: "Net-Worth Index",
-  tagline: "the architecture of wealth",
+  name: "The Book Of",
+  eyebrow: "Lives & Fortunes",
+  tagline: "every fortune has a story",
   description:
-    "Trace how the world's largest fortunes compounded over time — and the pivotal moments that bent each curve. A black-and-gold, open-source wealth observatory.",
+    "A living book of the people who built the world — interactive net-worth timelines and the moments, deals and lives behind each great fortune.",
 
-  // TODO(owner): replace these with your handles / URLs
   owner: "nishantkumar1292",
   repoUrl: "https://github.com/nishantkumar1292/networth_track",
-  siteUrl: "https://aureum.example",
+  siteUrl: "https://thebookof.com",
 
   dataDisclosure:
     "Net-worth figures are approximate public estimates compiled from Bloomberg, Forbes and public reporting. Provided for illustration and education — not financial advice.",
