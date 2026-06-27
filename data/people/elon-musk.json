@@ -1,0 +1,41 @@
+{
+  "id": "elon-musk",
+  "slug": "elon-musk",
+  "name": "Elon Musk",
+  "title": "CEO of Tesla & SpaceX",
+  "org": "Tesla · SpaceX · xAI",
+  "country": "United States",
+  "accent": "#f5d061",
+  "currentNetWorthUsd": 942000000000,
+  "asOf": "2026-06",
+  "sources": ["Bloomberg Billionaires Index", "Forbes", "Wikipedia: Wealth of Elon Musk"],
+  "series": [
+    { "t": "2002", "v": 180000000 },
+    { "t": "2008", "v": 200000000 },
+    { "t": "2010", "v": 330000000 },
+    { "t": "2012", "v": 2700000000 },
+    { "t": "2014", "v": 8400000000 },
+    { "t": "2016", "v": 10700000000 },
+    { "t": "2018", "v": 19900000000 },
+    { "t": "2019", "v": 22300000000 },
+    { "t": "2020", "v": 167000000000 },
+    { "t": "2021", "v": 270000000000 },
+    { "t": "2022", "v": 139000000000 },
+    { "t": "2023", "v": 220000000000 },
+    { "t": "2024", "v": 432000000000 },
+    { "t": "2025", "v": 600000000000 },
+    { "t": "2026", "v": 942000000000 }
+  ],
+  "events": [
+    { "id": "paypal-exit", "date": "2002-10", "title": "eBay buys PayPal", "blurb": "Musk walks away with about $180M and pours it into SpaceX, Tesla and SolarCity.", "impact": "up", "category": "exit", "deltaUsd": 180000000 },
+    { "id": "near-bankruptcy", "date": "2008-12", "title": "Both startups near collapse", "blurb": "Tesla and SpaceX almost fail in the financial crisis before last-minute funding and a NASA contract.", "impact": "down", "category": "market" },
+    { "id": "tesla-ipo", "date": "2010-06", "title": "Tesla goes public", "blurb": "The first IPO by a US carmaker since 1956 sets Musk on a billionaire trajectory.", "impact": "up", "category": "ipo" },
+    { "id": "going-private-tweet", "date": "2018-08", "title": "'Funding secured' fallout", "blurb": "An SEC settlement over his take-private tweet costs Musk the Tesla chairmanship and a $20M fine.", "impact": "down", "category": "legal" },
+    { "id": "tesla-surge", "date": "2020-12", "title": "Tesla's historic rally", "blurb": "A roughly eightfold year for Tesla stock vaults Musk into the world's richest tier.", "impact": "up", "category": "market", "deltaUsd": 140000000000 },
+    { "id": "worlds-richest", "date": "2021-01", "title": "World's richest person", "blurb": "Musk overtakes Bezos as Tesla's valuation marches toward $1 trillion.", "impact": "up", "category": "market" },
+    { "id": "twitter-buy", "date": "2022-10", "title": "Buys Twitter for $44B", "blurb": "Funded partly by selling Tesla shares during a tech sell-off, temporarily denting his fortune.", "impact": "down", "category": "acquisition", "deltaUsd": -44000000000 },
+    { "id": "pay-package", "date": "2025-12", "title": "Tesla pay package restored", "blurb": "Reinstatement of his record compensation deal adds hundreds of billions on paper.", "impact": "up", "category": "compensation" },
+    { "id": "first-trillionaire", "date": "2026-06", "title": "World's first trillionaire", "blurb": "A blockbuster SpaceX IPO briefly pushes Musk's net worth past $1 trillion.", "impact": "up", "category": "ipo" }
+  ],
+  "meta": { "isSeed": true, "status": "published", "submittedBy": "curated", "createdAt": "2026-06-27" }
+}

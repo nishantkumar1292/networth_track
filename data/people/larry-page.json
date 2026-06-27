@@ -1,0 +1,42 @@
+{
+  "id": "larry-page",
+  "slug": "larry-page",
+  "name": "Larry Page",
+  "title": "Co-founder of Google",
+  "org": "Google · Alphabet",
+  "country": "United States",
+  "accent": "#d4af37",
+  "currentNetWorthUsd": 289000000000,
+  "asOf": "2026-06",
+  "sources": ["Bloomberg Billionaires Index", "Forbes", "Wikipedia: Larry Page"],
+  "series": [
+    { "t": "2004", "v": 3800000000 },
+    { "t": "2007", "v": 16600000000 },
+    { "t": "2009", "v": 12000000000 },
+    { "t": "2012", "v": 20000000000 },
+    { "t": "2014", "v": 32700000000 },
+    { "t": "2015", "v": 30000000000 },
+    { "t": "2017", "v": 41000000000 },
+    { "t": "2019", "v": 51000000000 },
+    { "t": "2020", "v": 76000000000 },
+    { "t": "2021", "v": 120000000000 },
+    { "t": "2022", "v": 83000000000 },
+    { "t": "2023", "v": 110000000000 },
+    { "t": "2024", "v": 158000000000 },
+    { "t": "2025", "v": 230000000000 },
+    { "t": "2026", "v": 289000000000 }
+  ],
+  "events": [
+    { "id": "google-founded", "date": "1998", "title": "Google is founded", "blurb": "Page and Sergey Brin turn a Stanford search project into a company in 1998.", "impact": "up", "category": "founding" },
+    { "id": "google-ipo", "date": "2004-08", "title": "Google goes public", "blurb": "The August 2004 IPO at $85 a share makes Page a billionaire at age 30.", "impact": "up", "category": "ipo", "deltaUsd": 3800000000 },
+    { "id": "financial-crisis", "date": "2008-09", "title": "Financial crisis hits stock", "blurb": "The 2008 meltdown temporarily knocks down Google shares and Page's paper fortune.", "impact": "down", "category": "market" },
+    { "id": "android-mobile", "date": "2010", "title": "Android powers mobile era", "blurb": "Free Android and Chrome extend Google's advertising empire onto phones and browsers.", "impact": "up", "category": "product" },
+    { "id": "alphabet-restructuring", "date": "2015-08", "title": "Alphabet holding company created", "blurb": "Google reorganizes under a new parent, Alphabet, with Page as the holding company's CEO.", "impact": "up", "category": "founding" },
+    { "id": "steps-down-ceo", "date": "2019-12", "title": "Page steps down as CEO", "blurb": "He hands the Alphabet helm to Sundar Pichai in 2019 but keeps super-voting control.", "impact": "flat", "category": "personal" },
+    { "id": "pandemic-surge", "date": "2021", "title": "Pandemic digital boom", "blurb": "A surge in online activity and ad spending lifts Page past $120 billion.", "impact": "up", "category": "market", "deltaUsd": 44000000000 },
+    { "id": "tech-downturn", "date": "2022", "title": "2022 tech selloff", "blurb": "Rising rates and an advertising slowdown cut Alphabet's stock and Page's wealth sharply.", "impact": "down", "category": "market", "deltaUsd": -37000000000 },
+    { "id": "waymo-quantum", "date": "2024-12", "title": "Waymo and quantum bets", "blurb": "Expanding Waymo robotaxis and the Willow quantum chip validate Alphabet's long-shot wagers.", "impact": "up", "category": "product" },
+    { "id": "ai-rally", "date": "2025-11", "title": "Alphabet AI rally", "blurb": "Optimism over Gemini and Alphabet's AI lead drives the stock to records, vaulting Page toward $289 billion.", "impact": "up", "category": "market", "deltaUsd": 130000000000 }
+  ],
+  "meta": { "isSeed": true, "status": "published", "submittedBy": "curated", "createdAt": "2026-06-27" }
+}

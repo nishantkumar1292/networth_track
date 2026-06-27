@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+/* ============================================================
+   AUREUM — black & gold, luxury-futuristic design system
+   ============================================================ */
+
+@theme {
+  /* Ink (near-black) layers */
+  --color-ink: #050506;
+  --color-ink-2: #0a0a0e;
+  --color-ink-3: #111119;
+  --color-ink-4: #16161f;
+
+  /* Gold spectrum */
+  --color-gold: #d4af37;
+  --color-gold-bright: #f5d061;
+  --color-gold-glow: #ffe08a;
+  --color-gold-deep: #8a6d1e;
+
+  /* Text */
+  --color-champagne: #ece6d4;
+  --color-muted: #968f7e;
+  --color-faint: #5b574c;
+
+  /* Signal */
+  --color-crimson: #d2674f;
+  --color-rose: #e08a6f;
+
+  --shadow-glow: 0 0 28px rgba(212, 175, 55, 0.22);
+  --shadow-glow-strong: 0 0 44px rgba(245, 208, 97, 0.32);
+
+  --radius-xl: 1.25rem;
+}
+
+/* Map next/font variables to Tailwind font utilities */
+@theme inline {
+  --font-display: var(--ff-display), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--ff-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--ff-mono), ui-monospace, "SF Mono", monospace;
+}
+
+:root {
+  --line: rgba(212, 175, 55, 0.14);
+  --line-strong: rgba(212, 175, 55, 0.30);
+  --glass: rgba(17, 17, 24, 0.55);
+  --glass-strong: rgba(11, 11, 16, 0.72);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #050506;
+  color: var(--color-champagne);
+  font-family: var(--ff-sans), ui-sans-serif, system-ui, sans-serif;
+  background-image:
+    radial-gradient(1200px 820px at 12% -12%, rgba(212, 175, 55, 0.10), transparent 60%),
+    radial-gradient(1000px 720px at 112% 8%, rgba(138, 109, 30, 0.12), transparent 55%),
+    radial-gradient(900px 700px at 50% 124%, rgba(212, 175, 55, 0.06), transparent 60%);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Fine film grain overlay for a tactile, cinematic surface */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.035;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- Surfaces ---------- */
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(18px) saturate(125%);
+  -webkit-backdrop-filter: blur(18px) saturate(125%);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+}
+.glass-strong {
+  background: var(--glass-strong);
+  backdrop-filter: blur(22px) saturate(130%);
+  -webkit-backdrop-filter: blur(22px) saturate(130%);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-xl);
+}
+
+/* Hairline gold frame with a soft top sheen */
+.gilded {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+}
+.gilded::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(140deg, rgba(245, 208, 97, 0.45), rgba(212, 175, 55, 0.04) 40%, transparent 70%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* ---------- Type treatments ---------- */
+.text-gold-gradient {
+  background: linear-gradient(120deg, #fff3cf 0%, var(--color-gold-bright) 32%, var(--color-gold) 60%, var(--color-gold-deep) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.num {
+  font-family: var(--ff-mono), ui-monospace, "SF Mono", monospace;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  letter-spacing: -0.01em;
+}
+.eyebrow {
+  font-family: var(--ff-mono), ui-monospace, "SF Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  font-size: 0.66rem;
+  color: var(--color-muted);
+}
+
+.glow-gold {
+  box-shadow: var(--shadow-glow);
+}
+.text-glow {
+  text-shadow: 0 0 18px rgba(245, 208, 97, 0.45);
+}
+
+/* Hover lift for interactive cards */
+.lift {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.lift:hover {
+  transform: translateY(-3px);
+  border-color: var(--line-strong);
+  box-shadow: 0 18px 50px -24px rgba(212, 175, 55, 0.5);
+}
+
+/* Thin custom scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(212, 175, 55, 0.25) transparent;
+}
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, 0.22); border-radius: 99px; }
+*::-webkit-scrollbar-thumb:hover { background: rgba(212, 175, 55, 0.4); }
+
+/* ---------- Keyframes ---------- */
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.18); }
+}
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes sheen {
+  0% { transform: translateX(-120%) skewX(-12deg); }
+  100% { transform: translateX(220%) skewX(-12deg); }
+}
+
+.animate-fade-up { animation: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.animate-pulse-glow { animation: pulse-glow 2.6s ease-in-out infinite; }
+.animate-float { animation: float-y 6s ease-in-out infinite; }
+
+/* Shimmering gold divider / loading bar */
+.shimmer {
+  background: linear-gradient(90deg, transparent, rgba(245, 208, 97, 0.6), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 2.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "sergey-brin",
+  "slug": "sergey-brin",
+  "name": "Sergey Brin",
+  "title": "Co-founder of Google",
+  "org": "Google · Alphabet",
+  "country": "United States",
+  "accent": "#c9a24b",
+  "currentNetWorthUsd": 268000000000,
+  "asOf": "2026-06",
+  "sources": ["Bloomberg Billionaires Index", "Forbes", "Wikipedia: Sergey Brin"],
+  "series": [
+    { "t": "2004", "v": 3700000000 },
+    { "t": "2005", "v": 11000000000 },
+    { "t": "2007", "v": 18500000000 },
+    { "t": "2008", "v": 12000000000 },
+    { "t": "2010", "v": 15000000000 },
+    { "t": "2012", "v": 20000000000 },
+    { "t": "2014", "v": 29000000000 },
+    { "t": "2015", "v": 31000000000 },
+    { "t": "2017", "v": 45000000000 },
+    { "t": "2019", "v": 60000000000 },
+    { "t": "2020", "v": 73000000000 },
+    { "t": "2021", "v": 110000000000 },
+    { "t": "2022", "v": 76000000000 },
+    { "t": "2024", "v": 135000000000 },
+    { "t": "2025", "v": 255000000000 },
+    { "t": "2026", "v": 268000000000 }
+  ],
+  "events": [
+    { "id": "google-founded", "date": "1998-09", "title": "Google is founded", "blurb": "Brin and Larry Page incorporate Google out of their Stanford PhD search research.", "impact": "flat", "category": "founding" },
+    { "id": "google-ipo", "date": "2004-08", "title": "Google goes public", "blurb": "Google's Dutch-auction IPO instantly turns Brin's stake into multibillion-dollar paper wealth.", "impact": "up", "category": "ipo", "deltaUsd": 3700000000 },
+    { "id": "financial-crisis-2008", "date": "2008", "title": "Financial crisis dents shares", "blurb": "The global market crash drags Google stock lower and erases billions of his paper wealth.", "impact": "down", "category": "market", "deltaUsd": -6500000000 },
+    { "id": "alphabet-created", "date": "2015-08", "title": "Alphabet becomes parent", "blurb": "Google reorganizes under a new holding company, Alphabet, with Brin installed as its president.", "impact": "up", "category": "founding" },
+    { "id": "steps-down-president", "date": "2019-12", "title": "Steps down as president", "blurb": "Brin hands day-to-day control to Sundar Pichai while keeping his board seat and controlling stake.", "impact": "flat", "category": "personal" },
+    { "id": "tech-selloff-2022", "date": "2022", "title": "Tech selloff hits Alphabet", "blurb": "Rising rates and an ad slowdown sink Alphabet roughly a third, shrinking his fortune.", "impact": "down", "category": "market", "deltaUsd": -34000000000 },
+    { "id": "returns-to-ai", "date": "2023", "title": "Returns to hands-on AI work", "blurb": "Brin quietly rejoins Google's offices to help build its Gemini large language models.", "impact": "flat", "category": "product" },
+    { "id": "ai-surge-2025", "date": "2025", "title": "Alphabet AI rally accelerates", "blurb": "A blistering Alphabet rally adds roughly $97B to his wealth in a single year.", "impact": "up", "category": "market", "deltaUsd": 97000000000 },
+    { "id": "stock-gift-2025", "date": "2025-11", "title": "Gifts $1.1B in stock", "blurb": "Brin donates about $1.1B of Alphabet shares to charity after the AI-driven run-up.", "impact": "down", "category": "philanthropy", "deltaUsd": -1100000000 }
+  ],
+  "meta": { "isSeed": true, "status": "published", "submittedBy": "curated", "createdAt": "2026-06-27" }
+}

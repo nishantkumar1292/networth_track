@@ -1,0 +1,16 @@
+# Code owners — GitHub requests their review on matching PRs, and (with branch
+# protection) requires their approval before merge.
+#
+# Replace @your-github-handle with the maintainer's GitHub username (or a team).
+
+# Default: every change needs the maintainer's review.
+*                 @your-github-handle
+
+# The project's "philosophy" — paths that define what the app *is*.
+# Changes here always require explicit maintainer sign-off.
+/data/            @your-github-handle
+/lib/pricing.ts   @your-github-handle
+/config/          @your-github-handle
+/.github/         @your-github-handle
+/LICENSE          @your-github-handle
+/GOVERNANCE.md    @your-github-handle
