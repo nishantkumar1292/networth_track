@@ -6,7 +6,7 @@ the one canonical deployment. This document explains how that works so expectati
 
 ## Roles
 
-- **Maintainer** (`@your-github-handle`) — final authority on what merges, the product's
+- **Maintainer** (`@nishantkumar1292`) — final authority on what merges, the product's
   philosophy, the curated dataset, the pricing model, and the production deployment.
 - **Contributors** — anyone who opens a pull request. Hugely welcome; see
   [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -11,8 +11,8 @@ export const site = {
     "Trace how the world's largest fortunes compounded over time — and the pivotal moments that bent each curve. A black-and-gold, open-source wealth observatory.",
 
   // TODO(owner): replace these with your handles / URLs
-  owner: "your-github-handle",
-  repoUrl: "https://github.com/your-github-handle/networth_track",
+  owner: "nishantkumar1292",
+  repoUrl: "https://github.com/nishantkumar1292/networth_track",
   siteUrl: "https://aureum.example",
 
   dataDisclosure:
